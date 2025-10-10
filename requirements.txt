@@ -1,0 +1,13 @@
+streamlit
+tensorflow
+keras
+opencv-python
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+firebase-admin
+pyrebase4
+pillow
+PyPDF2

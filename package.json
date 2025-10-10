@@ -1,0 +1,8 @@
+{
+  "name": "data-pulse-facial-emotion-recognition",
+  "version": "1.0.0",
+  "description": "Facial Emotion Recognition project (Streamlit + CNN)",
+  "scripts": {
+    "start": "streamlit run src/app.py"
+  }
+}
